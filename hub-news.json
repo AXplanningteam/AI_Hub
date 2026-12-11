@@ -1,6 +1,12 @@
 {
-  "updated": "2026-12-11T06:06:47+09:00",
+  "updated": "2026-12-11T19:58:21+09:00",
   "items": [
+    {
+      "category": "인사이트",
+      "title": "[인사이트] AI 해킹이 바꾼 공격의 법칙: 본진이 아닌 가지를 노린다",
+      "url": "https://daoukiwoom.ai/contents/%ec%9d%b8%ec%82%ac%ec%9d%b4%ed%8a%b8-ai-%ed%95%b4%ed%82%b9%ec%9d%b4-%eb%b0%94%ea%be%bc-%ea%b3%b5%ea%b2%a9%ec%9d%98-%eb%b2%95%ec%b9%99-%eb%b3%b8%ec%a7%84%ec%9d%b4-%ec%95%84%eb%8b%8c-%ea%b0%80%ec%a7%80%eb%a5%bc-%eb%85%b8%eb%a6%b0%eb%8b%a4?utm_source=portal&utm_medium=widget&utm_campaign=ai_hub&utm_content=news_list",
+      "date": "2026-12-11"
+    },
     {
       "category": "AX 피플 | 키다리스튜디오",
       "title": "[AX 피플 | 키다리스튜디오] 일찍 퇴근하고 싶어서 시작했는데, 16억원의 세금을 환급받았다",
@@ -42,12 +48,6 @@
       "title": "[AX 피플] 30분 걸리던 보안 취약점 점검, AI 자동화로 끝내기",
       "url": "https://daoukiwoom.ai/contents/ax-%ed%94%bc%ed%94%8c-30%eb%b6%84-%ea%b1%b8%eb%a6%ac%eb%8d%98-%eb%b3%b4%ec%95%88-%ec%b7%a8%ec%95%bd%ec%a0%90-%ec%a0%90%ea%b2%80-ai-%ec%9e%90%eb%8f%99%ed%99%94%eb%a1%9c-%eb%81%9d%eb%82%b4%ea%b8%b0?utm_source=portal&utm_medium=widget&utm_campaign=ai_hub&utm_content=news_list",
       "date": "2026-10-27"
-    },
-    {
-      "category": "행사",
-      "title": "[행사] 2026 다우키움 AI 활용 경진대회 현장 후기",
-      "url": "https://daoukiwoom.ai/contents/%ed%96%89%ec%82%ac-2026-%eb%8b%a4%ec%9a%b0%ed%82%a4%ec%9b%80-ai-%ed%99%9c%ec%9a%a9-%ea%b2%bd%ec%a7%84%eb%8c%80%ed%9a%8c-%ed%98%84%ec%9e%a5-%ed%9b%84%ea%b8%b0?utm_source=portal&utm_medium=widget&utm_campaign=ai_hub&utm_content=news_list",
-      "date": "2026-10-26"
     }
   ]
 }
